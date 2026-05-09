@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+src/flood_dl_arcgis/__init__.py
+src/flood_dl_arcgis/data.py
+src/flood_dl_arcgis/infer.py
+src/flood_dl_arcgis/model.py
+src/flood_dl_arcgis/synthetic.py
+src/flood_dl_arcgis/train.py
+src/flood_dl_arcgis.egg-info/PKG-INFO
+src/flood_dl_arcgis.egg-info/SOURCES.txt
+src/flood_dl_arcgis.egg-info/dependency_links.txt
+src/flood_dl_arcgis.egg-info/requires.txt
+src/flood_dl_arcgis.egg-info/top_level.txt
+tests/test_synthetic.py

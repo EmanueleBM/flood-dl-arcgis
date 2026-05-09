@@ -1,0 +1,34 @@
+{
+  "Framework": "PyTorch",
+  "ModelType": "PixelClassification",
+  "ModelName": "FloodUNet",
+  "Description": "Educational flood probability model. Adapt paths and raster function before packaging as DLPK.",
+  "ModelFile": "model.pt",
+  "ImageHeight": 128,
+  "ImageWidth": 128,
+  "ExtractBands": [0, 1, 2, 3, 4, 5, 6],
+  "Classes": [
+    {
+      "Value": 0,
+      "Name": "low_flood_probability",
+      "Color": [52, 120, 180]
+    },
+    {
+      "Value": 1,
+      "Name": "high_flood_probability",
+      "Color": [220, 55, 45]
+    }
+  ],
+  "InputRastersProps": {
+    "RasterCount": 7,
+    "BandNames": [
+      "elevation",
+      "slope",
+      "buildings",
+      "streets",
+      "imperviousness",
+      "sewer_capacity",
+      "rainfall"
+    ]
+  }
+}
