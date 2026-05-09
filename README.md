@@ -114,7 +114,7 @@ Flujo recomendado:
 2. Exportar rasters alineados por zona de entrenamiento.
 3. Entrenar el modelo en Python/PyTorch.
 4. Exportar `model.pt`, `flood_unet.emd` y una funcion raster de inferencia si se empaqueta como `.dlpk`.
-5. Visualizar el GeoTIFF de salida en ArcGIS Pro.
+5. Visualizar el GeoTIFF de salida en ArcGIS 
 
 El archivo de este repositorio `arcgis/flood_unet.emd.template.json` es una plantilla educativa, no un paquete `.dlpk` final.
 
@@ -132,17 +132,4 @@ El archivo de este repositorio `arcgis/flood_unet.emd.template.json` es una plan
 
 ## Licencia
 
-MIT, salvo que anadas datos con restricciones propias.
-
-## Subir a GitHub
-
-```powershell
-git init
-git add .
-git commit -m "Initial flood deep learning ArcGIS project"
-git branch -M main
-git remote add origin https://github.com/TU-USUARIO/flood-dl-arcgis.git
-git push -u origin main
-```
-
-No subas datasets grandes, checkpoints pesados ni resultados temporales; ya estan excluidos en `.gitignore`.
+MIT
